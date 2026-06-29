@@ -24,7 +24,7 @@ This project predicts future monthly sales using a Linear Regression model built
 6. Visualize the regression line.
 
 ## Sample Prediction
-Predicted sales for Month 13.
+Predicted sales for Month 13,14,15.
 
 ## Author
 Syeda Momina Sherazi
